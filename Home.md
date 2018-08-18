@@ -17,3 +17,4 @@ For example, if deployed on local Tomcat,
 
     http://localhost:8080/test-angularjs-spa/
 
+![Home page screenshot](images/angular-web-page.png)
