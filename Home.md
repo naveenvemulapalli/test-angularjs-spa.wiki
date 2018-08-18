@@ -17,4 +17,6 @@ For example, if deployed on local Tomcat,
 
     http://localhost:8080/test-angularjs-spa/
 
+Home page of the sample web application looks as below:
+
 ![Home page screenshot](images/angular-web-page.png)
